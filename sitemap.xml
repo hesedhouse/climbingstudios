@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://climbingstudios.com/blog/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -843,6 +843,12 @@
   <url>
     <loc>https://climbingstudios.com/blog/2026-12-28-클라이밍-복장-추천-처음엔-뭘-입어야-할까.html</loc>
     <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://climbingstudios.com/blog/2026-12-29-커플-클라이밍-데이트로-왜-이렇게-인기일까.html</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
